@@ -1,16 +1,19 @@
-# Merhaba, ben Kübra Yaman 👋
-
-**Yazılım Mühendisi · Backend & Full Stack**
+<h1>
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/kubra-mobil.png" />
+    <img src="./assets/kubra.png" width="100%" alt="Merhaba, ben Kübra Yaman. Yazılım Mühendisi · Backend &amp; Full Stack" />
+  </picture>
+</h1>
 
 2020’den beri e-ticaret, fintech ve lojistik alanlarında çalışıyorum. Ağırlıklı olarak PHP ve .NET ile backend servisleri yazıyorum. Operasyon ekiplerinin kullandığı panelleri ise React ve Vue.js ile geliştiriyorum.
 
-## Üzerinde çalıştığım sistemler
+## <img src="./assets/sistemler.png" width="28" align="absmiddle" alt="" /> Deneyim
 
 - **E-ticaret** · Symfony tabanlı mikroservislerde kampanya ve indirim kuralları geliştirdim. Ödül kutusuna birden fazla kampanya, kupon ve puan ödülü tanımlama desteği ekledim. Satıcı hakedişleri ve finansal mutabakat üzerinde çalıştım. Faturalama adımlarını otomatikleştirdim.
 - **Ödeme sistemleri** · FAST, yurt dışı para transferi ve işlem onayı için API’ler geliştirdim. Operasyon panelinin backend’ini Laravel’den .NET Core’a taşıdım ve arayüzünü React ile yeniden geliştirdim.
 - **Lojistik** · Kuryelerin Android el terminalleri için Laravel servisleri yazdım. Kargo firmalarının API’lerini gönderi yönetim sistemine entegre ettim ve gönderi durumlarının otomatik güncellenmesini sağladım.
 
-## GitHub’da inceleyebileceğin projeler
+## <img src="./assets/projeler.png" width="28" align="absmiddle" alt="" /> Seçili projeler
 
 ### [Sipariş ve İndirim API’si](https://github.com/kubrayamann/ecommerce-api-case)
 
@@ -20,7 +23,7 @@ Laravel ile yazdığım bu API’de üç indirim kuralını [ayrı sınıflarda]
 
 Bu hayran projesinde yapay zekâ desteğiyle hazırlanan Türkçe çeviriyi kontrol etmek ve yamayı macOS’ta kurmak için Python ile bir komut satırı aracı yazdım. Araç, yama kaldırıldığında orijinal dosyayı yedekten geri yüklüyor.
 
-## Kullandığım teknolojiler
+## <img src="./assets/teknolojiler.png" width="28" align="absmiddle" alt="" /> Teknolojiler
 
 | Alan | Teknolojiler |
 | --- | --- |
@@ -30,4 +33,10 @@ Bu hayran projesinde yapay zekâ desteğiyle hazırlanan Türkçe çeviriyi kont
 | Mesajlaşma ve arama | RabbitMQ, AMQP, Elasticsearch |
 | Dağıtım ve izleme | Docker, Jenkins, Azure DevOps, Kibana, Sentry |
 
-[LinkedIn](https://linkedin.com/in/kubrayamann) · [Tüm depolarım](https://github.com/kubrayamann?tab=repositories) · [Instagram](https://instagram.com/kubrayamman)
+<p align="center">
+  <a href="https://linkedin.com/in/kubrayamann">LinkedIn</a>
+  &nbsp; <img src="./assets/kalp.png" width="16" align="absmiddle" alt="" /> &nbsp;
+  <a href="https://github.com/kubrayamann?tab=repositories">GitHub</a>
+  &nbsp; <img src="./assets/kalp.png" width="16" align="absmiddle" alt="" /> &nbsp;
+  <a href="https://instagram.com/kubrayamman">Instagram</a>
+</p>
