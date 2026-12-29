@@ -1,94 +1,33 @@
-<div align="center">
-  <img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" height="250" />
-</div>  
+# Merhaba, ben Kübra Yaman 👋
 
-<h2 align="center">Merhaba, ben Kübra Yaman 👋</h2>
-<p align="center">2020'den beri yazılım geliştiriyorum | Back-End Ağırlıklı | Öğrenmeyi seven biri 👩‍💻</p>
+**Yazılım Mühendisi · Backend & Full Stack**
 
----
+2020’den beri e-ticaret, fintech ve lojistik alanlarında çalışıyorum. Ağırlıklı olarak PHP ve .NET ile backend servisleri yazıyorum. Operasyon ekiplerinin kullandığı panelleri ise React ve Vue.js ile geliştiriyorum.
 
-🔭 Şu anda üzerinde çalıştığım projeler:  
-- `.NET 6`, `MySQL`, `Minimal API`, `JWT`, `Docker`, `Swagger`, `EF Core` ile bir **para transfer uygulaması**  
-- [Node.js ile Sosyal Medya Klonu](https://github.com/kubrayamann/social-nodejs)  
-- [React ile Sosyal Medya Arayüzü](https://github.com/kubrayamann/social-reactjs)  
+## Üzerinde çalıştığım sistemler
 
-🌱 Şu an öğreniyorum:  
-- **SOLID prensipleri**, **Design Pattern (Tasarım Desenleri)**  
-- **Test Driven Development (TDD)** ve **Temiz Kod** mimarileri  
+- **E-ticaret** · Symfony tabanlı mikroservislerde kampanya ve indirim kuralları geliştirdim. Ödül kutusuna birden fazla kampanya, kupon ve puan ödülü tanımlama desteği ekledim. Satıcı hakedişleri ve finansal mutabakat üzerinde çalıştım. Faturalama adımlarını otomatikleştirdim.
+- **Ödeme sistemleri** · FAST, yurt dışı para transferi ve işlem onayı için API’ler geliştirdim. Operasyon panelinin backend’ini Laravel’den .NET Core’a taşıdım ve arayüzünü React ile yeniden geliştirdim.
+- **Lojistik** · Kuryelerin Android el terminalleri için Laravel servisleri yazdım. Kargo firmalarının API’lerini gönderi yönetim sistemine entegre ettim ve gönderi durumlarının otomatik güncellenmesini sağladım.
 
-💬 Bana şunlarla ilgili sorular sorabilirsin:  
-- MERN Stack, .NET ile API geliştirme, JWT, Redis, EF Core, Docker ortamları  
+## GitHub’da inceleyebileceğin projeler
 
----
+### [Sipariş ve İndirim API’si](https://github.com/kubrayamann/ecommerce-api-case)
 
-## 🧰 Teknoloji Araç Kutum
+Laravel ile yazdığım bu API’de üç indirim kuralını [ayrı sınıflarda](https://github.com/kubrayamann/ecommerce-api-case/tree/main/app/Services/Discounts/Rules) tanımladım. Örneğin, belirli bir kategoriden en az iki ürün alındığında yalnızca en ucuz ürüne %20 indirim uygulanıyor. [DiscountCalculator](https://github.com/kubrayamann/ecommerce-api-case/blob/main/app/Services/Discounts/DiscountCalculator.php) her kuralı sırayla değerlendirip indirimleri kalem kalem listeliyor.
 
-<table><tr><td valign="top" width="25%">
-  
-### 💻 Programlama Dilleri  
-<div align="center">  
-<img src="https://profilinator.rishav.dev/skills-assets/csharp-original.svg" height="40" alt="C#" />  
-<img src="https://profilinator.rishav.dev/skills-assets/php-original.svg" height="40" alt="PHP" />  
-<img src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" height="40" alt="JavaScript" />  
-<img src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" height="40" alt="TypeScript" />  
-</div>
+### [Hollow Knight: Silksong Türkçe Yama](https://github.com/kubrayamann/silksong-turkce-yama)
 
-</td><td valign="top" width="25%">
+Bu hayran projesinde yapay zekâ desteğiyle hazırlanan Türkçe çeviriyi kontrol etmek ve yamayı macOS’ta kurmak için Python ile bir komut satırı aracı yazdım. Araç, yama kaldırıldığında orijinal dosyayı yedekten geri yüklüyor.
 
-### 🌐 Ön Yüz  
-<div align="center">  
-<img src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" height="40" alt="React" />  
-<img src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" height="40" alt="Bootstrap" />  
-<img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" height="40" alt="CSS3" />  
-<img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" height="40" alt="HTML5" />  
-</div>
+## Kullandığım teknolojiler
 
-</td><td valign="top" width="25%">
+| Alan | Teknolojiler |
+| --- | --- |
+| Backend ve API | PHP, Symfony, Laravel, C#, .NET Core, Node.js, REST, Doctrine ORM |
+| Web arayüzleri | TypeScript, JavaScript, React, Vue.js |
+| Veritabanı ve önbellek | PostgreSQL, MySQL, SQL Server, Oracle, Redis |
+| Mesajlaşma ve arama | RabbitMQ, AMQP, Elasticsearch |
+| Dağıtım ve izleme | Docker, Jenkins, Azure DevOps, Kibana, Sentry |
 
-### 🔧 Arka Yüz  
-<div align="center">  
-<img src="https://profilinator.rishav.dev/skills-assets/dotnetcore.png" height="40" alt=".NET Core" />  
-<img src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" height="40" alt="Node.js" />  
-<img src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" height="40" alt="Express.js" />  
-<img src="https://www.vectorlogo.zone/logos/laravel/laravel-icon.svg" height="40" alt="Laravel" />  
-</div>
-
-</td><td valign="top" width="25%">
-
-### 🗄️ Veritabanı ve DevOps  
-<div align="center">  
-<img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" height="40" alt="MySQL" />  
-<img src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" height="40" alt="MongoDB" />  
-<img src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" height="40" alt="Redis" />  
-<img src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" height="40" alt="Docker" />  
-</div>
-
-</td></tr></table>
-
----
-
-## 📊 GitHub İstatistikleri
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kubrayamann&show_icons=true&count_private=true&hide_border=true&theme=algolia" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kubrayamann&layout=compact&theme=algolia" />
-</p>
-
----
-
-## 🌐 Benimle İletişime Geç
-
-<div align="center">
-  <a href="https://github.com/kubrayamann" target="_blank">
-    <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/kubrayamann" target="_blank">
-    <img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/kubrayamman" target="_blank">
-    <img src="https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>  
-</div>
-
----
+[LinkedIn](https://linkedin.com/in/kubrayamann) · [Tüm depolarım](https://github.com/kubrayamann?tab=repositories) · [Instagram](https://instagram.com/kubrayamman)
