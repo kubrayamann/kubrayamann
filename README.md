@@ -1,7 +1,7 @@
 <h1>
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/kubra-mobil.png" />
-    <img src="./assets/kubra.png" width="100%" alt="Merhaba, ben Kübra Yaman. Yazılım Mühendisi · Backend &amp; Full Stack" />
+    <source media="(max-width: 600px)" srcset="./assets/kapak-mobil.png" />
+    <img src="./assets/kapak.png" width="100%" alt="Merhaba, ben Kübra Yaman Özbakır. Yazılım Mühendisi · Backend &amp; Full Stack" />
   </picture>
 </h1>
 
